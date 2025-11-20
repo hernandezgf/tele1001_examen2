@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrucciones del Examen - Circuitos DC</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        .main-container {
+            max-width: 900px;
+            margin: 40px auto;
+        }
+        .instruction-card {
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+        }
+        .header-section {
+            background-color: #212529;
+            color: white;
+            padding: 40px 30px;
+            border-radius: 8px 8px 0 0;
+        }
+        .header-section h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .header-section .lead {
+            font-size: 1rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        .content-section {
+            padding: 40px 30px;
+        }
+        h4 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #212529;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+        h6 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #495057;
+        }
+        .info-box {
+            background-color: #f8f9fa;
+            border-left: 3px solid #6c757d;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .scoring-table {
+            margin: 20px 0;
+        }
+        .scoring-table table {
+            border: 1px solid #dee2e6;
+        }
+        .scoring-table th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+            color: #495057;
+            border-bottom: 2px solid #dee2e6;
+        }
+        .points-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: #212529;
+            color: white;
+            border-radius: 4px;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+        .requirement-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .requirement-list li {
+            padding: 8px 0 8px 30px;
+            position: relative;
+        }
+        .requirement-list li:before {
+            content: "•";
+            position: absolute;
+            left: 10px;
+            font-weight: bold;
+            color: #6c757d;
+        }
+        .example-box {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .warning-section {
+            background-color: #fff3cd;
+            border-left: 3px solid #ffc107;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        .critical-section {
+            background-color: #f8d7da;
+            border-left: 3px solid #dc3545;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        .checklist {
+            background-color: #d1ecf1;
+            border-left: 3px solid #0dcaf0;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .bi {
+            margin-right: 8px;
+        }
+        code {
+            background-color: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        .table-borderless td {
+            padding: 10px 15px;
+        }
+        .section-number {
+            display: inline-block;
+            width: 28px;
+            height: 28px;
+            background-color: #212529;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="instruction-card">
+            <!-- Header -->
+            <div class="header-section">
+                <h1>Instrucciones del Examen</h1>
+                <p class="lead mb-2">Análisis de Circuitos DC - Capítulos 5 y 6</p>
+                <span class="badge bg-light text-dark">Total: 100 puntos</span>
+            </div>
+
+            <div class="content-section">
+                <!-- Sistema de Puntuación -->
+                <h4>Sistema de Puntuación</h4>
+                <p>Este examen utiliza un <strong>sistema de puntuación dual</strong> diseñado para evaluar tanto su conocimiento conceptual como sus habilidades de resolución de problemas.</p>
+                
+                <div class="scoring-table">
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th style="width: 40%;">Tipo de Pregunta</th>
+                                <th style="width: 30%;">Puntuación</th>
+                                <th style="width: 30%;">Requisitos</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Preguntas Conceptuales</strong><br>
+                                    <small class="text-muted">No requieren cálculos</small>
+                                </td>
+                                <td><span class="points-badge">2 puntos</span></td>
+                                <td>Solo respuesta correcta</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>Preguntas Computacionales</strong><br>
+                                    <small class="text-muted">Requieren cálculos/análisis</small>
+                                </td>
+                                <td>
+                                    <span class="points-badge">1 punto</span> Respuesta<br>
+                                    <span class="points-badge mt-1">+1 punto</span> Procedimiento
+                                </td>
+                                <td>Respuesta + Procedimiento documentado</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Identificación -->
+                <h4>¿Cómo Identificar Preguntas Computacionales?</h4>
+                
+                <div class="info-box">
+                    <h6>Una pregunta REQUIERE procedimiento si involucra:</h6>
+                    <ul class="requirement-list">
+                        <li><strong>Cálculos numéricos</strong> (corrientes, voltajes, resistencias, potencias)</li>
+                        <li><strong>Aplicación de leyes</strong> (Ley de Ohm, KVL, KCL)</li>
+                        <li><strong>Fórmulas y ecuaciones</strong> (divisores de voltaje/corriente, resistencia equivalente)</li>
+                        <li><strong>Análisis de circuitos</strong> (múltiples pasos de solución)</li>
+                        <li><strong>Verificaciones matemáticas</strong> (comprobación con KVL/KCL)</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h6>Preguntas que NO requieren procedimiento:</h6>
+                    <ul class="requirement-list">
+                        <li>Preguntas de Verdadero/Falso conceptuales</li>
+                        <li>Definiciones y conceptos teóricos</li>
+                        <li>Preguntas de selección múltiple puramente conceptuales sin cálculos</li>
+                        <li>Comparaciones cualitativas sin valores numéricos</li>
+                    </ul>
+                </div>
+
+                <!-- Requisitos del Procedimiento -->
+                <h4>Requisitos para Documentar Procedimientos</h4>
+
+                <p><strong>Para cada pregunta computacional debe incluir:</strong></p>
+
+                <div class="info-box">
+                    <h6><span class="section-number">1</span>Diagrama del Circuito (cuando aplique)</h6>
+                    <ul class="requirement-list">
+                        <li>Dibujado claramente (a mano o digital)</li>
+                        <li>Componentes etiquetados (E₁, E₂, R₁, R₂, I₁, I₂, etc.)</li>
+                        <li><strong>Polaridades marcadas correctamente</strong> (+ y -)</li>
+                        <li>Direcciones de corriente con flechas</li>
+                        <li>Valores numéricos identificados</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h6><span class="section-number">2</span>Datos y Incógnitas</h6>
+                    <ul class="requirement-list">
+                        <li>Lista de valores conocidos (Dados)</li>
+                        <li>Identificación clara de lo que se busca (Encontrar)</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h6><span class="section-number">3</span>Desarrollo Paso a Paso</h6>
+                    <ul class="requirement-list">
+                        <li>Fórmulas utilizadas <strong>antes</strong> de sustituir valores</li>
+                        <li>Sustitución numérica con valores y unidades</li>
+                        <li>Operaciones matemáticas intermedias</li>
+                        <li>Explicación breve de cada paso</li>
+                        <li><strong>Respuesta final</strong> resaltada o encerrada en recuadro</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h6><span class="section-number">4</span>Verificación (cuando aplique)</h6>
+                    <ul class="requirement-list">
+                        <li><strong>Circuitos Serie:</strong> Verificar con KVL (suma algebraica de voltajes = 0)</li>
+                        <li><strong>Circuitos Paralelo:</strong> Verificar con KCL (suma algebraica de corrientes = 0) y/o calcular R<sub>T</sub> con dos métodos diferentes</li>
+                    </ul>
+                </div>
+
+                <!-- Ejemplo -->
+                <div class="example-box">
+                    <h6>Ejemplo de Formato:</h6>
+                    <div class="mt-3 ms-2">
+                        <p class="mb-1"><strong>Nombre:</strong> Juan Rodríguez Pérez</p>
+                        <p class="mb-1"><strong>Pregunta #15</strong></p>
+                        <hr>
+                        <p class="mb-1"><strong>Dados:</strong> E = 60V, R₁ = 10Ω, R₂ = 20Ω, R₃ = 30Ω</p>
+                        <p class="mb-2"><strong>Encontrar:</strong> Corriente total (I<sub>T</sub>)</p>
+                        <p class="mb-1"><strong>Fórmula:</strong> R<sub>T</sub> = R₁ + R₂ + R₃</p>
+                        <p class="mb-1"><strong>Sustitución:</strong> R<sub>T</sub> = 10Ω + 20Ω + 30Ω = 60Ω</p>
+                        <p class="mb-1"><strong>Fórmula:</strong> I<sub>T</sub> = E / R<sub>T</sub></p>
+                        <p class="mb-2"><strong>Sustitución:</strong> I<sub>T</sub> = 60V / 60Ω = 1A</p>
+                        <div class="border border-dark p-2 bg-white">
+                            <strong>Respuesta: I<sub>T</sub> = 1 A</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formato del Archivo -->
+                <h4>Formato del Archivo a Entregar</h4>
+
+                <div class="info-box">
+                    <h6><i class="bi bi-file-pdf"></i>Nombre del Archivo:</h6>
+                    <p class="mb-2"><code>Apellido_Nombre_Procedimientos.pdf</code></p>
+                    <p class="text-muted mb-0"><small><strong>Ejemplo:</strong> Rodriguez_Juan_Procedimientos.pdf</small></p>
+                </div>
+
+                <p><strong>Especificaciones del archivo PDF:</strong></p>
+                <ul class="requirement-list">
+                    <li><strong>Un solo archivo PDF</strong> con todos los procedimientos</li>
+                    <li><strong>Cada página debe incluir su nombre completo</strong> en el encabezado</li>
+                    <li>Páginas numeradas secuencialmente</li>
+                    <li>Número de pregunta claramente identificado</li>
+                    <li>Procedimientos ordenados numéricamente</li>
+                    <li>Calidad legible (si es escaneado, buena resolución)</li>
+                    <li>Páginas en orientación vertical preferiblemente</li>
+                </ul>
+
+                <!-- No se aceptará -->
+                <div class="warning-section">
+                    <h6><i class="bi bi-x-circle"></i>No se aceptará:</h6>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul class="requirement-list">
+                                <li>Archivos en formatos diferentes a PDF</li>
+                                <li>Procedimientos sin diagramas (cuando se requiera)</li>
+                                <li>Solo respuestas finales sin desarrollo</li>
+                                <li>Archivos ilegibles o de mala calidad</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="requirement-list mb-0">
+                                <li>Páginas sin nombre del estudiante</li>
+                                <li>Diagramas sin polaridades marcadas</li>
+                                <li>Procedimientos desordenados</li>
+                                <li>Múltiples archivos separados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advertencia Crítica -->
+                <div class="critical-section">
+                    <h5 class="mb-3"><i class="bi bi-exclamation-triangle"></i>Advertencia Crítica</h5>
+                    <p class="mb-2"><strong>Para las preguntas computacionales:</strong></p>
+                    <ul class="mb-3">
+                        <li>Sin procedimiento documentado = <strong>Solo 1 punto</strong> (aunque la respuesta sea correcta)</li>
+                        <li>Con procedimiento completo y correcto = <strong>2 puntos completos</strong></li>
+                        <li>Sin archivo PDF subido = <strong>Se pierde el punto adicional de todas las preguntas computacionales</strong></li>
+                    </ul>
+                    <p class="mb-0">El procedimiento documentado demuestra su <strong>comprensión real y profunda</strong> del análisis de circuitos DC, no solo memorización de fórmulas.</p>
+                </div>
+
+                <!-- Resumen de Pasos -->
+                <h4>Resumen: Pasos para Completar el Examen</h4>
+                <ol>
+                    <li class="mb-2">Lea todas las preguntas y determine cuáles requieren procedimiento</li>
+                    <li class="mb-2">Responda todas las preguntas seleccionando las opciones correctas</li>
+                    <li class="mb-2">En hoja aparte, desarrolle el procedimiento completo de cada pregunta computacional</li>
+                    <li class="mb-2">Incluya su nombre en cada página del procedimiento</li>
+                    <li class="mb-2">Digitalice o tome fotos claras de sus procedimientos</li>
+                    <li class="mb-2">Genere un PDF único con todos los procedimientos ordenados</li>
+                    <li class="mb-2">Nombre el archivo correctamente: <code>Apellido_Nombre_Procedimientos.pdf</code></li>
+                    <li class="mb-0">Suba el archivo en la última pregunta del examen</li>
+                </ol>
+
+                <!-- Checklist Final -->
+                <div class="checklist mt-4">
+                    <h6><i class="bi bi-check-square"></i>Verificación antes de subir:</h6>
+                    <table class="table table-borderless table-sm mb-0">
+                        <tbody>
+                            <tr><td>☐ Archivo en formato PDF</td></tr>
+                            <tr><td>☐ Nombre correcto del archivo</td></tr>
+                            <tr><td>☐ Todas las páginas con su nombre</td></tr>
+                            <tr><td>☐ Procedimientos completos y ordenados</td></tr>
+                            <tr><td>☐ Archivo legible y de buena calidad</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Footer -->
+                <div class="text-center mt-5 pt-4 border-top text-muted">
+                    <p class="mb-1">Lea cuidadosamente cada pregunta y trabaje con orden y claridad.</p>
+                    <p class="mb-0">Si tiene dudas sobre los requisitos, consulte al instructor antes del examen.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
